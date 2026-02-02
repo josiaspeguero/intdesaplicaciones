@@ -1,0 +1,7 @@
+{
+  "name": "intDesarrolloMovil",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}
